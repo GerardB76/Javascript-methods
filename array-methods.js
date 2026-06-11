@@ -14,7 +14,8 @@ console.log(cookieIngredients);
 // ---- Verwachte uitkomst: [ 'Hawai', 'Margherita', 'Salami' ]
 
 const pizzas = ["Hawai", "Margherita"];
-
+pizzas.push("Salami");
+console.log(pizzas);
 
 
 /* Opdracht 2: */
@@ -24,12 +25,19 @@ const pizzas = ["Hawai", "Margherita"];
 
 const brownieIngredients = ["Noten", "Eieren", "Bloem", "Cacao", "Chocoladestukjes", "Bakpoeder"];
 
+const firstItem = brownieIngredients.shift();
+
+console.log(firstItem);
+console.log(brownieIngredients);
 
 /* Opdracht 3: */
 // Draai de volgorde van onderstaande array met namen om en log de gehele array in de terminal om te kijken is het gelukt is
 // ---- Verwachte uitkomst: [ 'Piet', 'Jan', 'Henk' ]
 
 const names = ["Henk", "Jan", "Piet"];
+
+names.reverse();
+console.log(names);
 
 
 
@@ -40,4 +48,5 @@ const names = ["Henk", "Jan", "Piet"];
 const cities = ["Utrecht", "Maastricht", "Eindhoven"];
 
 
-
+cities.splice(1, 0, "Amsterdam");
+console.log(cities);
